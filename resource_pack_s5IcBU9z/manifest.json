@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "乐魂护符资源包",
+        "min_engine_version": [
+            1,
+            21,
+            90
+        ],
+        "name": "乐魂护符 - 资源包",
+        "uuid": "3914cd26-81f0-4fbc-96fe-3cfd36553e03",
+        "version": [
+            1,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "e9238b68-9b1f-47b2-b1e8-22375a8a0a9b",
+            "version": [
+                1,
+                0,
+                1
+            ]
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "format_version": "1.21.90",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "emomcemclehfjych:music_soul_talisman"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": [
+            {
+                "item": "minecraft:echo_shard"
+            }
+        ],
+        "pattern": [
+            "AGA",
+            "GEG",
+            "AGA"
+        ],
+        "key": {
+            "A": {
+                "item": "minecraft:amethyst_shard"
+            },
+            "G": {
+                "item": "minecraft:ghast_tear"
+            },
+            "E": {
+                "item": "minecraft:echo_shard"
+            }
+        },
+        "result": {
+            "item": "emomcemclehfjych:music_soul_talisman",
+            "count": 1
+        }
+    }
+}

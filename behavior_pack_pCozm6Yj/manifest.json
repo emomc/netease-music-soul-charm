@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "乐魂护符行为包",
+        "min_engine_version": [
+            1,
+            21,
+            90
+        ],
+        "name": "乐魂护符 - 行为包",
+        "uuid": "0685f39e-0ff6-4e1a-a530-d639a37a7296",
+        "version": [
+            1,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "285639f9-8b03-4bef-aed6-28a492bbabff",
+            "version": [
+                1,
+                0,
+                1
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "3914cd26-81f0-4fbc-96fe-3cfd36553e03",
+            "version": [
+                1,
+                0,
+                1
+            ]
+        }
+    ]
+}
